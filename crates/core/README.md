@@ -8,8 +8,8 @@ upstream MCP servers, and the traffic capture behind `mcpgw watch`.
 **If you want the tool, install `mcpgw`, not this crate:**
 
 ```sh
-curl -fsSL https://github.com/kennywillbe/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
-brew install kennywillbe/tap/mcpgw
+curl -fsSL https://github.com/emresimseeek/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
+brew install emresimseeek/tap/mcpgw
 cargo install mcpgw
 ```
 
@@ -18,7 +18,7 @@ dependencies, and the client adapters are useful on their own if you're
 building something else that has to edit the same config files. The API is not
 stable yet and will move with the CLI.
 
-- Repository: <https://github.com/kennywillbe/mcpgw>
-- Documentation: <https://kennywillbe.github.io/mcpgw/>
+- Repository: <https://github.com/emresimseeek/mcpgw>
+- Documentation: <https://emresimseeek.github.io/mcpgw/>
 
 Licensed under MIT or Apache-2.0, at your option.

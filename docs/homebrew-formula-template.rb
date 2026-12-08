@@ -1,37 +1,37 @@
-# Starting point for Formula/mcpgw.rb in kennywillbe/homebrew-tap.
+# Starting point for Formula/mcpgw.rb in emresimseeek/homebrew-tap.
 #
 # After a release is published, fill in the four sha256 values from the
 # release's SHA256SUMS asset:
 #
-#   curl -fsSL https://github.com/kennywillbe/mcpgw/releases/download/v0.1.0/SHA256SUMS
+#   curl -fsSL https://github.com/emresimseeek/mcpgw/releases/download/v0.1.0/SHA256SUMS
 #
-# Then `brew install kennywillbe/tap/mcpgw` works off the release tarballs —
+# Then `brew install emresimseeek/tap/mcpgw` works off the release tarballs —
 # no compilation on the user's machine.
 
 class Mcpgw < Formula
   desc "One binary that manages your MCP servers across every client and gateways their traffic"
-  homepage "https://github.com/kennywillbe/mcpgw"
+  homepage "https://github.com/emresimseeek/mcpgw"
   version "0.1.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/kennywillbe/mcpgw/releases/download/v#{version}/mcpgw-#{version}-aarch64-apple-darwin.tar.gz"
+      url "https://github.com/emresimseeek/mcpgw/releases/download/v#{version}/mcpgw-#{version}-aarch64-apple-darwin.tar.gz"
       sha256 "0000000000000000000000000000000000000000000000000000000000000000"
     end
     on_intel do
-      url "https://github.com/kennywillbe/mcpgw/releases/download/v#{version}/mcpgw-#{version}-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/emresimseeek/mcpgw/releases/download/v#{version}/mcpgw-#{version}-x86_64-apple-darwin.tar.gz"
       sha256 "0000000000000000000000000000000000000000000000000000000000000000"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kennywillbe/mcpgw/releases/download/v#{version}/mcpgw-#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/emresimseeek/mcpgw/releases/download/v#{version}/mcpgw-#{version}-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "0000000000000000000000000000000000000000000000000000000000000000"
     end
     on_arm do
-      url "https://github.com/kennywillbe/mcpgw/releases/download/v#{version}/mcpgw-#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/emresimseeek/mcpgw/releases/download/v#{version}/mcpgw-#{version}-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "0000000000000000000000000000000000000000000000000000000000000000"
     end
   end

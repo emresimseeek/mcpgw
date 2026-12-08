@@ -21,8 +21,8 @@ discussion.
 ## Enforcement
 
 Report unacceptable behaviour by opening a
-[private security advisory](https://github.com/kennywillbe/mcpgw/security/advisories/new)
-or contacting @kennywillbe directly through GitHub. Reports are handled
+[private security advisory](https://github.com/emresimseeek/mcpgw/security/advisories/new)
+or contacting @emresimseeek directly through GitHub. Reports are handled
 confidentially. Maintainers may warn, temporarily block, or permanently ban
 anyone whose behaviour they consider unacceptable, and will explain the reason
 for the decision.

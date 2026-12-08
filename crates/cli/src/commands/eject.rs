@@ -386,7 +386,7 @@ fn binary_hint() -> String {
     };
     match update::install_method(&exe) {
         InstallMethod::Cargo => "cargo uninstall mcpgw".to_owned(),
-        InstallMethod::Homebrew => "brew uninstall kennywillbe/tap/mcpgw".to_owned(),
+        InstallMethod::Homebrew => "brew uninstall emresimseeek/tap/mcpgw".to_owned(),
         InstallMethod::Standalone => format!("delete {}", exe.display()),
     }
 }

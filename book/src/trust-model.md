@@ -310,7 +310,7 @@ What that means for what mcpgw holds:
   presented, so a provider that moves to another authorization server gets a
   fresh login instead of a token offered to a stranger.
 - mcpgw identifies itself with a public, static [Client ID Metadata
-  Document](https://kennywillbe.github.io/mcpgw/client.json) — one document for
+  Document](https://emresimseeek.github.io/mcpgw/client.json) — one document for
   every install. The authorization server fetches it; it says who mcpgw is and
   nothing about your machine.
 - **Your client's own token is never passed through.** The gateway presents the

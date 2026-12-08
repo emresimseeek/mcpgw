@@ -5,7 +5,7 @@ use std::time::Duration;
 use anyhow::Context as _;
 
 /// The repository releases are published to.
-const REPO: &str = "kennywillbe/mcpgw";
+const REPO: &str = "emresimseeek/mcpgw";
 
 /// Points every release lookup at another host. This is a test seam: the
 /// suite serves canned release JSON and archives from a loopback listener,
@@ -175,11 +175,11 @@ mod tests {
         let endpoints = Endpoints::default();
         assert_eq!(
             endpoints.latest_url(),
-            "https://api.github.com/repos/kennywillbe/mcpgw/releases/latest"
+            "https://api.github.com/repos/emresimseeek/mcpgw/releases/latest"
         );
         assert_eq!(
             endpoints.asset_url("0.2.0", "mcpgw-0.2.0-x86_64-apple-darwin.tar.gz"),
-            "https://github.com/kennywillbe/mcpgw/releases/download/v0.2.0/mcpgw-0.2.0-x86_64-apple-darwin.tar.gz"
+            "https://github.com/emresimseeek/mcpgw/releases/download/v0.2.0/mcpgw-0.2.0-x86_64-apple-darwin.tar.gz"
         );
     }
 

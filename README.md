@@ -2,12 +2,12 @@
 
 **One binary. All your MCP servers, every client, every call — visible and controlled.**
 
-[![CI](https://github.com/kennywillbe/mcpgw/actions/workflows/ci.yml/badge.svg)](https://github.com/kennywillbe/mcpgw/actions/workflows/ci.yml)
+[![CI](https://github.com/emresimseeek/mcpgw/actions/workflows/ci.yml/badge.svg)](https://github.com/emresimseeek/mcpgw/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/mcpgw.svg)](https://crates.io/crates/mcpgw)
 
-**[Documentation →](https://kennywillbe.github.io/mcpgw/)**
+**[Documentation →](https://emresimseeek.github.io/mcpgw/)**
 
-![demo](https://raw.githubusercontent.com/kennywillbe/mcpgw/main/docs/demo.gif)
+![demo](https://raw.githubusercontent.com/emresimseeek/mcpgw/main/docs/demo.gif)
 
 <!-- The GIF above is generated with vhs from docs/demo.tape: `vhs docs/demo.tape`. -->
 
@@ -29,8 +29,8 @@ the calls — so the list is in one place and so is the traffic.
 
 ```sh
 # one of:
-curl -fsSL https://github.com/kennywillbe/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
-brew install kennywillbe/tap/mcpgw
+curl -fsSL https://github.com/emresimseeek/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
+brew install emresimseeek/tap/mcpgw
 cargo install mcpgw
 ```
 
@@ -183,7 +183,7 @@ one config, every client, real traffic.
 
 Every client entry mcpgw writes points at the gateway, so one process now holds
 every server's credentials and one log records every call. The
-[trust model](https://kennywillbe.github.io/mcpgw/trust-model.html) is the full
+[trust model](https://emresimseeek.github.io/mcpgw/trust-model.html) is the full
 version of what that does and does not protect. The short one:
 
 - The gateway binds to `127.0.0.1` by default and has no authentication:
@@ -230,7 +230,7 @@ version of what that does and does not protect. The short one:
 ## Contributing
 
 Conventional commits, green CI, PRs against `main` — details in
-[CONTRIBUTING.md](https://github.com/kennywillbe/mcpgw/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/emresimseeek/mcpgw/blob/main/CONTRIBUTING.md).
 
 ## License
 

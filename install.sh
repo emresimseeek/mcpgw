@@ -4,7 +4,7 @@
 # piping it from a release URL always matches that release's layout.
 set -eu
 
-REPO=kennywillbe/mcpgw
+REPO=emresimseeek/mcpgw
 INSTALL_DIR=${MCPGW_INSTALL_DIR:-$HOME/.local/bin}
 VERSION=${MCPGW_VERSION:-latest}
 
