@@ -9,7 +9,7 @@ versions.
 
 Please **do not open a public issue** for security problems.
 
-Use GitHub's [private vulnerability reporting](https://github.com/kennywillbe/mcpgw/security/advisories/new).
+Use GitHub's [private vulnerability reporting](https://github.com/emresimseeek/mcpgw/security/advisories/new).
 Include:
 
 - affected version (`mcpgw --version`) and OS

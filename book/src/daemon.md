@@ -121,7 +121,7 @@ The unit is short and worth reading:
 ```ini
 [Unit]
 Description=mcpgw MCP gateway
-Documentation=https://github.com/kennywillbe/mcpgw
+Documentation=https://github.com/emresimseeek/mcpgw
 
 [Service]
 Type=simple

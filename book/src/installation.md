@@ -6,7 +6,7 @@ these you already trust.
 ## Installer script
 
 ```sh
-curl -fsSL https://github.com/kennywillbe/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
+curl -fsSL https://github.com/emresimseeek/mcpgw/releases/latest/download/mcpgw-installer.sh | sh
 ```
 
 Detects your platform, downloads that archive and puts the binary in
@@ -23,7 +23,7 @@ archive route below and verify against `SHA256SUMS` yourself.
 ## Homebrew
 
 ```sh
-brew install kennywillbe/tap/mcpgw
+brew install emresimseeek/tap/mcpgw
 ```
 
 ## Cargo
@@ -42,7 +42,7 @@ Every release attaches one archive per platform plus a combined `SHA256SUMS`:
 ```sh
 version=0.1.0
 target=aarch64-apple-darwin
-base=https://github.com/kennywillbe/mcpgw/releases/download/v${version}
+base=https://github.com/emresimseeek/mcpgw/releases/download/v${version}
 
 curl -fsSLO "${base}/mcpgw-${version}-${target}.tar.gz"
 curl -fsSLO "${base}/SHA256SUMS"

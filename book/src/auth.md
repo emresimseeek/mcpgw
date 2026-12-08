@@ -75,7 +75,7 @@ In the order the [2026-07-28 spec][spec] asks for:
    present the same one.
 2. **A Client ID Metadata Document**, when the authorization server advertises
    `client_id_metadata_document_supported`. The client id *is* an https URL —
-   <https://kennywillbe.github.io/mcpgw/client.json> — which the authorization
+   <https://emresimseeek.github.io/mcpgw/client.json> — which the authorization
    server fetches to learn who is asking. One document for every install of
    mcpgw, the way Claude Code ships one; the document is public and static and
    says nothing about your machine.
@@ -239,7 +239,7 @@ $ mcpgw doctor --probe
   "version": 1,
   "server": "linear",
   "credentials": {
-    "client_id": "https://kennywillbe.github.io/mcpgw/client.json",
+    "client_id": "https://emresimseeek.github.io/mcpgw/client.json",
     "token_response": {
       "access_token": "…",
       "token_type": "bearer",

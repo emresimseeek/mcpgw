@@ -1,13 +1,13 @@
 [book]
 title = "mcpgw"
-authors = ["kennywillbe"]
+authors = ["emresimseeek"]
 language = "en"
 src = "src"
 
 [output.html]
-git-repository-url = "https://github.com/kennywillbe/mcpgw"
-edit-url-template = "https://github.com/kennywillbe/mcpgw/edit/main/book/{path}"
-site-url = "https://kennywillbe.github.io/mcpgw/"
+git-repository-url = "https://github.com/emresimseeek/mcpgw"
+edit-url-template = "https://github.com/emresimseeek/mcpgw/edit/main/book/{path}"
+site-url = "https://emresimseeek.github.io/mcpgw/"
 default-theme = "rust"
 # Single-theme site: OS dark preference also resolves to rust, and the
 # picker is hidden via custom.css so the theme cannot be switched at all.

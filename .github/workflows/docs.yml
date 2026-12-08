@@ -1,6 +1,6 @@
 name: Docs
 
-# Publishes book/ to https://kennywillbe.github.io/mcpgw/.
+# Publishes book/ to https://emresimseeek.github.io/mcpgw/.
 # Requires Settings → Pages → Source: "GitHub Actions" (one-time).
 
 on:

@@ -93,7 +93,7 @@ screen names them so a full uninstall is three deletions you make yourself:
 Nothing of yours was deleted. To remove mcpgw entirely, delete these yourself:
   config   ~/.config/mcpgw/config.toml
   state    ~/.local/share/mcpgw   (backups, logs, captured traffic)
-  binary   brew uninstall kennywillbe/tap/mcpgw
+  binary   brew uninstall emresimseeek/tap/mcpgw
 ```
 
 The binary line matches how mcpgw was installed — `cargo uninstall mcpgw` for a

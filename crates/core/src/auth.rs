@@ -58,7 +58,7 @@ use tokio::io::{AsyncBufReadExt as _, AsyncWriteExt as _, BufReader};
 /// The document itself lives at `book/src/client.json`: mdbook copies every
 /// non-markdown file under `src` into the published site, so the page that
 /// documents this and the document it names are one deployment.
-pub const CLIENT_ID_URL: &str = "https://kennywillbe.github.io/mcpgw/client.json";
+pub const CLIENT_ID_URL: &str = "https://emresimseeek.github.io/mcpgw/client.json";
 
 /// The name an authorization server shows the user on its consent screen when
 /// it registers us dynamically. The document at [`CLIENT_ID_URL`] carries the
@@ -1068,7 +1068,7 @@ mod tests {
         let cimd = tokens(
             Some(60),
             true,
-            "https://kennywillbe.github.io/mcpgw/client.json",
+            "https://emresimseeek.github.io/mcpgw/client.json",
         );
         assert_eq!(cimd.identity(None), Identity::Cimd);
         let dcr = tokens(Some(60), true, "s6BhdRkqt3");
